@@ -2,7 +2,9 @@
 
 <p align="center">
   <strong>面向微信公众号创作者的 AI 写作、智能排版与微信兼容发布工作台</strong>
+  <p><img src="./demo.jpg" /></p>
 </p>
+
 
 <p align="center">
   <a href="https://github.com/jitOffice/wx-editor"><img alt="GitHub Repo" src="https://img.shields.io/badge/GitHub-jitOffice%2Fwx--editor-111827?logo=github" /></a>
