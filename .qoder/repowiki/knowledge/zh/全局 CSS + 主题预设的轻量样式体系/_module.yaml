@@ -1,0 +1,11 @@
+schema_version: 1
+module_path: frontend_style
+title: 全局 CSS + 主题预设的轻量样式体系
+scope: []
+source_files:
+    - src/styles.css
+    - src/data/themePresets.ts
+    - src/types.ts
+    - src/App.vue
+depends_on: []
+related_to: []

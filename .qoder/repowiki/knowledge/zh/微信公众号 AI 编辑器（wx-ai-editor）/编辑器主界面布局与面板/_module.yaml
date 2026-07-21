@@ -1,0 +1,12 @@
+schema_version: 1
+module_path: editor_ui
+title: 编辑器主界面布局与面板
+scope:
+    - src/components/EditorShell.vue
+    - src/components/SidebarPanel.vue
+    - src/components/RightPanel.vue
+source_files: []
+depends_on: []
+related_to:
+    - path: app_shell
+    - path: services

@@ -1,0 +1,18 @@
+schema_version: 1
+module_path: ""
+title: 微信公众号 AI 编辑器（wx-ai-editor）
+scope:
+    - README.md
+    - .gitignore
+    - index.html
+    - package.json
+    - tsconfig.json
+    - tsconfig.node.json
+    - vite.config.ts
+    - LICENSE
+    - package-lock.json
+    - prd.md
+    - prd.original.md
+source_files: []
+depends_on: []
+related_to: []

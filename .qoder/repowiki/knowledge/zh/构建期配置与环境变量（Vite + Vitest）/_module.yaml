@@ -1,0 +1,11 @@
+schema_version: 1
+module_path: configuration_system
+title: 构建期配置与环境变量（Vite + Vitest）
+scope: []
+source_files:
+    - vite.config.ts
+    - package.json
+    - src/env.d.ts
+    - .gitignore
+depends_on: []
+related_to: []

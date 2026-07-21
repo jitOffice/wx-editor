@@ -1,0 +1,139 @@
+# 知识卡导出索引文件
+schema_version: 1
+locale: zh-CN
+branch: main
+nodes_managed: true
+exported_at: "2026-07-20T02:24:22Z"
+modules:
+    "":
+        dir_name: 微信公众号 AI 编辑器（wx-ai-editor）
+        title: 微信公众号 AI 编辑器（wx-ai-editor）
+        scope:
+            - README.md
+            - .gitignore
+            - index.html
+            - package.json
+            - tsconfig.json
+            - tsconfig.node.json
+            - vite.config.ts
+            - LICENSE
+            - package-lock.json
+            - prd.md
+            - prd.original.md
+        source_files: []
+        children:
+            - app_shell
+            - editor_ui
+            - services
+        depends_on: []
+        related_to: []
+    app_shell:
+        dir_name: 应用外壳与全局样式
+        title: 应用外壳与全局样式
+        scope:
+            - src/App.vue
+            - src/main.ts
+            - src/styles.css
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: editor_ui
+    build_system:
+        dir_name: Vite + Vue 3 前端构建与测试体系
+        title: Vite + Vue 3 前端构建与测试体系
+        scope: []
+        source_files:
+            - package.json
+            - vite.config.ts
+            - tsconfig.json
+            - tsconfig.node.json
+            - tests/wechatExporter.test.ts
+        children: []
+        depends_on: []
+        related_to: []
+    configuration_system:
+        dir_name: 构建期配置与环境变量（Vite + Vitest）
+        title: 构建期配置与环境变量（Vite + Vitest）
+        scope: []
+        source_files:
+            - vite.config.ts
+            - package.json
+            - src/env.d.ts
+            - .gitignore
+        children: []
+        depends_on: []
+        related_to: []
+    dependency_management:
+        dir_name: 前端依赖管理（Vite + Vue 3 生态）
+        title: 前端依赖管理（Vite + Vue 3 生态）
+        scope: []
+        source_files:
+            - package.json
+            - package-lock.json
+            - vite.config.ts
+            - tsconfig.json
+        children: []
+        depends_on: []
+        related_to: []
+    editor_ui:
+        dir_name: 编辑器主界面布局与面板
+        title: 编辑器主界面布局与面板
+        scope:
+            - src/components/EditorShell.vue
+            - src/components/SidebarPanel.vue
+            - src/components/RightPanel.vue
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: app_shell
+            - path: services
+    error_handling:
+        dir_name: 浏览器端轻量错误处理：静默降级与结构化问题报告
+        title: 浏览器端轻量错误处理：静默降级与结构化问题报告
+        scope: []
+        source_files:
+            - src/services/wechatExporter.ts
+            - src/services/jitwordAdapter.ts
+            - src/stores/articleStore.ts
+            - src/types.ts
+            - tests/wechatExporter.test.ts
+        children: []
+        depends_on: []
+        related_to: []
+    frontend_style:
+        dir_name: 全局 CSS + 主题预设的轻量样式体系
+        title: 全局 CSS + 主题预设的轻量样式体系
+        scope: []
+        source_files:
+            - src/styles.css
+            - src/data/themePresets.ts
+            - src/types.ts
+            - src/App.vue
+        children: []
+        depends_on: []
+        related_to: []
+    logging_system:
+        dir_name: 无统一日志系统（仅使用 console 与结构化问题对象）
+        title: 无统一日志系统（仅使用 console 与结构化问题对象）
+        scope: []
+        source_files:
+            - src/services/wechatExporter.ts
+            - src/types.ts
+            - src/services/jitwordAdapter.ts
+        children: []
+        depends_on: []
+        related_to: []
+    services:
+        dir_name: AI 辅助、编辑器适配与微信公众号导出服务
+        title: AI 辅助、编辑器适配与微信公众号导出服务
+        scope:
+            - src/services/aiService.ts
+            - src/services/jitwordAdapter.ts
+            - src/services/wechatExporter.ts
+        source_files: []
+        children: []
+        depends_on: []
+        related_to:
+            - path: editor_ui

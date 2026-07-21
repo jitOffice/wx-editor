@@ -1,0 +1,11 @@
+schema_version: 1
+module_path: services
+title: AI 辅助、编辑器适配与微信公众号导出服务
+scope:
+    - src/services/aiService.ts
+    - src/services/jitwordAdapter.ts
+    - src/services/wechatExporter.ts
+source_files: []
+depends_on: []
+related_to:
+    - path: editor_ui

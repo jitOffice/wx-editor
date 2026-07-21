@@ -1,0 +1,12 @@
+schema_version: 1
+module_path: error_handling
+title: 浏览器端轻量错误处理：静默降级与结构化问题报告
+scope: []
+source_files:
+    - src/services/wechatExporter.ts
+    - src/services/jitwordAdapter.ts
+    - src/stores/articleStore.ts
+    - src/types.ts
+    - tests/wechatExporter.test.ts
+depends_on: []
+related_to: []

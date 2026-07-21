@@ -1,0 +1,11 @@
+schema_version: 1
+module_path: dependency_management
+title: 前端依赖管理（Vite + Vue 3 生态）
+scope: []
+source_files:
+    - package.json
+    - package-lock.json
+    - vite.config.ts
+    - tsconfig.json
+depends_on: []
+related_to: []
